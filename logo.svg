@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" role="img" aria-label="الرواق">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0c2942"/><stop offset="1" stop-color="#176b78"/></linearGradient></defs>
+<g transform="translate(18 18)"><path d="M18 140V78C18 38 48 8 88 8s70 30 70 70v62" fill="none" stroke="url(#g)" stroke-width="13" stroke-linecap="round"/><path d="M44 140V83c0-25 19-44 44-44s44 19 44 44v57" fill="none" stroke="#e3ad35" stroke-width="8" stroke-linecap="round"/><path d="M89 93l34-34M89 93l-3-35M89 93l35-3" fill="none" stroke="#e3ad35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="89" cy="18" r="8" fill="#e3ad35"/></g>
+<text x="535" y="112" text-anchor="end" font-family="Cairo, Tahoma, sans-serif" font-size="84" font-weight="900" fill="#102b43">الرواق</text>
+<path d="M260 133H535" stroke="#e3ad35" stroke-width="6" stroke-linecap="round"/>
+</svg>
